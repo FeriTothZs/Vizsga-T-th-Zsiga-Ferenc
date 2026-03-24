@@ -1,0 +1,1 @@
+A program egy objektumorientált rendezvénykezelő rendszer TypeScriptben. Az Event osztály a rendezvényeket, a Participant a résztvevőket kezeli. Az EventManager végzi a rendezvények létrehozását, módosítását, törlését és lekérdezését. A rendezvények típusát az EventType enum adja meg.
